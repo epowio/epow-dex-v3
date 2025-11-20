@@ -1,0 +1,37 @@
+EPoW DEX – Uniswap v3 Fork on ETHW
+
+This repository contains a forked and adapted version of the Uniswap v3 protocol
+(core and periphery) for use on the EthereumPoW (ETHW) network.
+
+LICENSING
+
+1. Uniswap v3 Core
+   - Source files under contracts/v3-core are derived from the official
+     Uniswap v3 core repository.
+   - These files remain licensed under the Uniswap Business Source License
+     1.1 (BUSL-1.1) with its defined change date and subsequent conversion
+     to a GPL-compatible license.
+   - For the full and authoritative license text, copy the LICENSE file
+     from: https://github.com/Uniswap/v3-core
+
+2. Uniswap v3 Periphery
+   - Source files under contracts/v3-periphery are derived from the official
+     Uniswap v3 periphery repository.
+   - These files remain licensed under the GNU General Public License,
+     version 2.0 or later (GPL-2.0-or-later), as indicated in their SPDX
+     headers.
+   - For the full and authoritative license text, copy the LICENSE file
+     from: https://github.com/Uniswap/v3-periphery
+
+3. Original EPoW-specific Code
+   - All original code, scripts, configuration files, and documentation
+     created for the EPoW / ETHW deployment (for example under scripts/,
+     config/, and this README) are licensed separately under the MIT
+     License, as described in LICENSE-epow.
+
+By using, modifying, or distributing this repository, you agree to comply
+with:
+   - The Uniswap v3 core license (BUSL-1.1 / GPL after change date)
+   - The Uniswap v3 periphery license (GPL-2.0-or-later)
+   - The MIT license terms for EPoW-specific code
+as applicable to the respective files.
